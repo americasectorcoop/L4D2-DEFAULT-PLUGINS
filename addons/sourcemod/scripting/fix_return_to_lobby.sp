@@ -18,7 +18,7 @@ public void OnPluginStart()
 	HookUserMessage(GetUserMessageId("DisconnectToLobby"), OnDisconnectToLobby, true);
 }
 
-public Action OnDisconnectToLobby(UserMsg msg_id, Handle bf, const players[], int playersNum, bool reliable, bool init)
+public Action OnDisconnectToLobby(UserMsg msg_id, Handle bf, const int[] players, int playersNum, bool reliable, bool init)
 {
 	static bool bAllowDisconnect;
 

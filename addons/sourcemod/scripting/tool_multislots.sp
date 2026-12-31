@@ -784,7 +784,7 @@ stock int FindBotToTakeOver()
 stock int SetEntityTempHealth(int client, int hp)
 {
 	SetEntPropFloat(client, Prop_Send, "m_healthBufferTime", GetGameTime());
-	int float newOverheal = hp * 1.0; // prevent tag mismatch
+	float newOverheal = hp * 1.0; // prevent tag mismatch
 	SetEntPropFloat(client, Prop_Send, "m_healthBuffer", newOverheal);
 }
 
